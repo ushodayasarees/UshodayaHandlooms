@@ -1,0 +1,6 @@
+{
+  "name": "Ushodaya Handlooms",
+  "description": "Direct-from-loom luxury Indian handloom saree boutique specializing in Gadwal Pattu and traditional silk sarees, retail & wholesale ordering, and a protected admin console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
